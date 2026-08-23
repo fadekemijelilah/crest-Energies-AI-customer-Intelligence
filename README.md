@@ -1,45 +1,136 @@
-# crest-Energies-AI-customer-Intelligence
-AI-powered customer intelligence transformation project for CREST ENERGIES, covering project planning, stakeholder analysis, WBS, risk management and communication planning.
+# CREST ENERGIES – AI-Powered Customer Intelligence Transformation Project
 
-Project Overview
+## Project Overview
 
-AnalystLab Africa Consulting is supporting CREST ENERGIES with the initiation and planning of an AI-powered customer intelligence transformation project.
+The AI-Powered Customer Intelligence Transformation Project for CREST ENERGIES focuses on using customer data, AI-powered analytics, and customer intelligence dashboards to support better customer understanding and business decision-making.
 
-The project addresses fragmented customer information, manual reporting, limited predictive analytics and limited customer insights. The proposed solution centralizes customer data, applies AI-driven analytics and provides interactive dashboards for management.
+This repository documents the project management planning and scheduling activities completed throughout the project, from initial project planning through advanced schedule analysis and control.
 
+---
 
-Deliverables
+## Project Objectives
 
-Business Understanding Report
+The project aims to:
 
-Project Charter
+- Establish a structured customer intelligence transformation approach.
+- Identify and consolidate relevant customer data sources.
+- Prepare and validate customer data for analysis.
+- Apply AI-powered analytics to generate customer insights.
+- Develop customer intelligence dashboards.
+- Support improved business decision-making through data-driven insights.
+- Establish a structured approach for implementation, validation, and project closure.
 
-Stakeholder Register
+---
 
-Work Breakdown Structure (WBS)
+# Project Management Journey
 
-Risk Register
+## Week 1 – Project Initiation and Planning
 
-Communication Plan
+Week 1 focused on establishing the foundation of the project and defining how the project would be managed.
 
-Project Parameters
+### Deliverables
 
-Client: CREST ENERGIES
+- Project Charter
+- Stakeholder Register
+- Work Breakdown Structure (WBS)
+- Risk Register
+- Communication Plan
+- Business Understanding Report
 
-Consulting Firm: AnalystLab Africa Consulting
+### Key Areas Covered
 
-Junior Project Manager: Jelilat Fadekemi Muhydeen
+- Project objectives and scope
+- Stakeholder identification and analysis
+- Project deliverables
+- Work breakdown and project structure
+- Initial project risks
+- Communication requirements
 
-Duration: 16 weeks
+---
 
-Estimated Budget: USD 150,000
+## Week 2 – Project Scheduling and Execution Planning
 
-Success Criteria
+Week 2 focused on translating the project plan into a structured schedule and preparing the project for execution.
 
-95% customer data accuracy
+### Deliverables
 
-90% user adoption
+- Project Schedule
+- Gantt Chart
+- Critical Path Analysis
+- Resource Allocation Plan
+- Project Budget
+- Project Execution Strategy
 
-15% improvement in customer retention
+### Key Areas Covered
 
-Completion within approved budget and schedule
+- Activity sequencing
+- Task durations
+- Start and finish dates
+- Dependencies
+- Resource assignment
+- Project timeline
+- Schedule planning
+- Resource and budget planning
+- Execution approach
+
+---
+
+## Week 3 – Advanced Scheduling and Schedule Control
+
+Week 3 focused on analyzing the existing project schedule in greater detail and strengthening schedule control.
+
+### Deliverables
+
+- Updated Project Schedule
+- Updated / Confirmed Gantt Chart
+- Project Network Diagram
+- Advanced Critical Path Analysis
+- Schedule Risk Assessment
+- Schedule Improvement Recommendations Report
+
+### Key Areas Covered
+
+- Review and refinement of project activities and dependencies
+- Activity sequencing and predecessor relationships
+- Project Network Diagram using activity relationships
+- Critical Path Analysis
+- Earliest Start (ES)
+- Earliest Finish (EF)
+- Latest Start (LS)
+- Latest Finish (LF)
+- Total Float / Slack
+- Schedule-related risks
+- Risk mitigation and contingency planning
+- Schedule improvement and delay prevention
+
+---
+
+# Tools Used
+
+- Microsoft Excel
+- Microsoft Word
+- GitHub
+
+---
+
+# Key Project Management Skills
+
+Through this project, the following project management areas were practiced:
+
+- Project Initiation
+- Project Planning
+- Project Scheduling
+- Work Breakdown Structure Development
+- Stakeholder Management
+- Risk Management
+- Dependency Management
+- Gantt Chart Development
+- Network Diagramming
+- Critical Path Analysis
+- Resource Planning
+- Schedule Risk Assessment
+- Schedule Control
+- Project Documentation
+
+---
+
